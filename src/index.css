@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap');
+
+
+/* Use Epilogue */
+.font-epilogue {
+  font-family: 'Epilogue', sans-serif;
+}
+
+/* Use Roboto */
+.font-roboto {
+  font-family: 'Roboto', sans-serif;
+}
